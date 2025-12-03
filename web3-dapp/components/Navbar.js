@@ -5,11 +5,7 @@ import { ConnectButton } from '@rainbow-me/rainbowkit'
 
 export default function Navbar() {
   const navItems = [
-    { name: 'LaunchPad', href: '/launchpad' },
     { name: 'Bridge', href: '/bridge' },
-    { name: 'Swap', href: '/swap' },
-    { name: 'Pool', href: '/pool' },
-    { name: 'Farm', href: '/farm' },
   ]
 
   return (
@@ -18,7 +14,7 @@ export default function Navbar() {
         <div className="flex items-center gap-6">
           <Link href="/" className="flex items-center space-x-2">
             <span className="text-2xl font-bold bg-gradient-to-r from-blue-600 to-violet-600 bg-clip-text text-transparent" suppressHydrationWarning>
-              DeFi DApp
+              CCIP Bridge
             </span>
           </Link>
 
