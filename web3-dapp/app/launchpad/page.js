@@ -7,7 +7,8 @@ import { parseUnits, formatUnits, formatUSD } from '@/lib/utils/units'
 import { formatRelativeTime, formatDate } from '@/lib/utils/format'
 import ApproveButton from '@/components/ApproveButton'
 import { TOKENS, getTokenAddress, getProtocolAddress } from '@/lib/constants'
-import { LAUNCHPAD_ABI, ERC20_ABI } from '@/lib/abis'
+import { LAUNCHPAD_ABI } from '@/lib/abis/launchpad'
+import { ERC20_ABI } from '@/lib/abis/erc20'
 
 /**
  * LaunchPad 页面（代币发行平台）

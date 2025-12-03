@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react'
 import { useAccount, useReadContract, useWriteContract, useWaitForTransactionReceipt } from 'wagmi'
 import { parseUnits } from '@/lib/utils/units'
-import { ERC20_ABI } from '@/lib/abis'
+import { ERC20_ABI } from '@/lib/abis/erc20'
 
 /**
  * ApproveButton Component
