@@ -5,8 +5,7 @@ import { ConnectButton } from '@rainbow-me/rainbowkit'
 
 export default function Navbar() {
   const navItems = [
-    { name: 'LaunchPad', href: '/launchpad' },
-    { name: 'Bridge', href: '/bridge' },
+    { name: 'Dashboard', href: '/dashboard' },
     { name: 'Swap', href: '/swap' },
     { name: 'Pool', href: '/pool' },
     { name: 'Farm', href: '/farm' },
